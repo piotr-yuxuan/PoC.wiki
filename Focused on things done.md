@@ -1,0 +1,1 @@
+Focused on things done
