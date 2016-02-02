@@ -1,7 +1,7 @@
 ## Gentle introductions
 
  * [Clojure](http://cs.lmu.edu/~ray/notes/introclojure/)
- * [Logic programming](https://www.youtube.com/watch?v=irjP8BO1B8Y]
+ * [Logic programming](https://www.youtube.com/watch?v=irjP8BO1B8Y)
  * [Emacs](http://mally.stanford.edu/~sr/computing/emacs.html)
 
 ## Technical references
