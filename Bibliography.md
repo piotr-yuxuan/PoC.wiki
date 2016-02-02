@@ -1,5 +1,3 @@
-# Bibliography
-
 ## Gentle introductions
 
  * [Clojure](http://cs.lmu.edu/~ray/notes/introclojure/)
