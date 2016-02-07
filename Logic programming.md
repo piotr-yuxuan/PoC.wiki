@@ -1,4 +1,4 @@
-A lot of people have originated, comprehended and explained logic programming better than what I could ever do. However, here is a short explanation by example to show how mind-quakingly powerful can this be.
+A lot of people have originated, comprehended and explained logic or constraint programming better than what I could ever do. However, here is a short example to show how mind-quakingly powerful can this be.
 
 Let's say we start with the following state:
 
