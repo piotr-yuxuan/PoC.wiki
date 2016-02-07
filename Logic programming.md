@@ -70,7 +70,7 @@ The logical rules (or goals, as `core.logic` calls them) can be explained that w
 
 Once these rules have been uttered, one can give them all they know and ask them for what they want. If you know nothing special about the data within the state but just want the position, define three new logic variables afresh and ask for the possible positions:
 
-```
+```clojure
 (let [[type colour position] (repeatedly 3 lvar)
       asked position]
   (distinct (run* [q]
