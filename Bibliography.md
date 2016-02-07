@@ -18,11 +18,13 @@ Language-related
  * [`core.logic`](https://github.com/clojure/core.logic) and its [wiki](https://github.com/clojure/core.logic/wiki)
  * [`instaparse`](https://github.com/Engelberg/instaparse/)
  * [Arcadia](https://github.com/arcadia-unity/Arcadia) and its [wiki](https://github.com/arcadia-unity/Arcadia/wiki)
+ * Unity editor: [seminal post](http://blogs.unity3d.com/2015/08/26/unity-comes-to-linux-experimental-build-now-available/) and Arch [wiki page](https://wiki.archlinux.org/index.php/Unity3D)
 
 Chess-related
 
  * [Rules of Chess](https://en.wikipedia.org/wiki/Rules_of_chess)
  * [PGN](http://www6.chessclub.com/help/PGN-spec) (portable game notation for Chess)
+ * [Algebraic notation](https://en.wikipedia.org/wiki/Algebraic_notation_%28chess%29)
 
 ## Reference books
 
