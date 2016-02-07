@@ -38,7 +38,7 @@ Without logic programming, it would be straightforward to write a function to pe
                (assoc % position)
                %))
           '()
-          (get-in initial-state [:positions :white]))
+          (get-in initial-state [:positions colour]))
 
 ;; and so forth
 ```
