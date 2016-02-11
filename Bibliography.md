@@ -24,6 +24,7 @@ Chess-related
 
  * [Rules of Chess](https://en.wikipedia.org/wiki/Rules_of_chess)
  * [PGN](http://www6.chessclub.com/help/PGN-spec) (portable game notation for Chess)
+ * [FEN](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
  * [Algebraic notation](https://en.wikipedia.org/wiki/Algebraic_notation_%28chess%29)
 
 ## Reference books
@@ -37,3 +38,7 @@ Implementation
 
  * [Living clojure](http://www.isbnsearch.org/isbn/9781491909041)
  * [Clojure for the Brave and True](http://www.isbnsearch.org/isbn/9781593275914)
+
+## Data
+
+ * [Opening book](http://en.chessbase.com/portals/4/files/news/2010/games/silversuite.pgn)
